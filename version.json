@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "version": "0.17.1",
-  "apk": "https://github.com/skylar1230123/shahty-updates/releases/download/v0.17.1/shahty-0.17.1.apk",
-  "notes": "Автопереподключение при обрыве и возврате из фона, защита клиента, новая иконка, зашифрованные спрайты, анонимная статистика."
+  "versionCode": 21,
+  "version": "0.17.2",
+  "apk": "https://github.com/skylar1230123/shahty-updates/releases/download/v0.17.2/shahty-0.17.2.apk",
+  "notes": "Автопереподключение, защита, новая иконка, зашифрованные спрайты, анонимная статистика, исправленная установка обновлений."
 }
