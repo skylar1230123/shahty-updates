@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "version": "0.17.2",
-  "apk": "https://github.com/skylar1230123/shahty-updates/releases/download/v0.17.2/shahty-0.17.2.apk",
-  "notes": "Автопереподключение, защита, новая иконка, зашифрованные спрайты, анонимная статистика, исправленная установка обновлений."
+  "versionCode": 22,
+  "version": "0.17.3",
+  "apk": "https://github.com/skylar1230123/shahty-updates/releases/download/v0.17.3/shahty-0.17.3.apk",
+  "notes": "Здание «Левиафан» (W) теперь со своими частицами — щупальца."
 }
